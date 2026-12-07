@@ -139,3 +139,4 @@
 - [2026-12-03] (Thursday) Improved channel column: airport returns both channel and band (e.g. 6 or 36+1) — handled correctly
 - [2026-12-04] (Friday) Added --no-legend flag and print_legend() helper; verified rich Text() styling for per-cell colour
 - [2026-12-04] (Friday) Added --no-legend flag and print_legend() helper; verified rich Text() styling for per-cell colour
+- [2026-12-07] (Monday) Investigated RSSI calibration: added signal bar thresholds (-50/-60/-70/-80 dBm) with descriptive labels
