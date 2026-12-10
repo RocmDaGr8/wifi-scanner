@@ -141,3 +141,4 @@
 - [2026-12-04] (Friday) Added --no-legend flag and print_legend() helper; verified rich Text() styling for per-cell colour
 - [2026-12-07] (Monday) Investigated RSSI calibration: added signal bar thresholds (-50/-60/-70/-80 dBm) with descriptive labels
 - [2026-12-09] (Wednesday) Validated WPA3 detection in security_style() — SAE handshake correctly flagged green vs WPA2 yellow
+- [2026-12-10] (Thursday) Researched 802.11 beacon frame structure: management frame subtype 8, broadcast to ff:ff:ff:ff:ff:ff
