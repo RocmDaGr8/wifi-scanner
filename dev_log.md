@@ -143,3 +143,4 @@
 - [2026-12-09] (Wednesday) Validated WPA3 detection in security_style() — SAE handshake correctly flagged green vs WPA2 yellow
 - [2026-12-10] (Thursday) Researched 802.11 beacon frame structure: management frame subtype 8, broadcast to ff:ff:ff:ff:ff:ff
 - [2026-12-11] (Friday) Tested -n/--limit flag to cap output rows; confirmed sorting by RSSI preserves strongest-first ordering
+- [2026-12-12] (Saturday) Documented legal basis: beacon frames are publicly broadcast (IEEE 802.11-2020 9.3.3.2), no auth needed
