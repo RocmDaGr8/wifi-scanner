@@ -147,3 +147,4 @@
 - [2026-12-15] (Tuesday) Ran scanner against 5 GHz channels — confirmed airport -s covers both 2.4 GHz and 5 GHz bands
 - [2026-12-16] (Wednesday) Tested airport -s parser against networks with spaces in SSID — fixed join logic for multi-word SSIDs
 - [2026-12-16] (Wednesday) Tested airport -s parser against networks with spaces in SSID — fixed join logic for multi-word SSIDs
+- [2026-12-17] (Thursday) Investigated RSSI calibration: added signal bar thresholds (-50/-60/-70/-80 dBm) with descriptive labels
