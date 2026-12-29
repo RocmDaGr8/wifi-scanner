@@ -155,3 +155,4 @@
 - [2026-12-24] (Thursday) Added --no-legend flag and print_legend() helper; verified rich Text() styling for per-cell colour
 - [2026-12-25] (Friday) Ran scanner against 5 GHz channels — confirmed airport -s covers both 2.4 GHz and 5 GHz bands
 - [2026-12-28] (Monday) Added -w/--watch flag for live-dashboard auto-refresh mode using rich console.clear()
+- [2026-12-29] (Tuesday) Validated WPA3 detection in security_style() — SAE handshake correctly flagged green vs WPA2 yellow
